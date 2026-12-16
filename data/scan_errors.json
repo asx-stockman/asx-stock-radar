@@ -1,8 +1,7 @@
 {
-  "updated_utc": "2026-12-16T03:06:17.124943+00:00",
-  "skipped": 7,
+  "updated_utc": "2026-12-16T18:16:18.335402+00:00",
+  "skipped": 6,
   "errors": [
-    "INTC: insufficient history (<65 sessions)",
     "WPL.AX: insufficient history (<65 sessions)",
     "IPL.AX: insufficient history (<65 sessions)",
     "ROKU: insufficient history (<65 sessions)",
